@@ -1,0 +1,76 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xf (SPI_FAST_FLASH_BOOT)
+Saved PC:0x400543e0
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5810,len:0x438
+load:0x403cc710,len:0x90c
+load:0x403ce710,len:0x2624
+entry 0x403cc710
+---
+--- Starting 
+INFO: Started UART at 115200
+INFO: Starting...
+INFO: LittleFS mounted
+INFO: Load settings...
+INFO: Loading 556 bytes
+INFO: Settings read
+INFO: Settings loaded. Version 5
+INFO: ----- SETTINGS ----
+INFO:    wifw:
+INFO:       SSID: HOME
+INFO:       password: 15121820
+INFO:       host: 
+INFO:       enableOtaOnNetwork: true
+INFO:       wifiEnabled: false
+INFO:    mqtt:
+INFO:       enabled: false
+INFO:       server: 92.168.4.254
+INFO:       port: 1883
+INFO:       reconIntervalMs: 1000
+INFO:       device name: pressure_controller_test
+INFO:       The name of the topic to report that the device is alive:   deviceReady
+INFO:       The name of topic to report the pump state:                 pump/pressure_controller_test
+INFO:       The name of topic to report the pressure value:             pressure/pressure_controller_test
+INFO:       The name of topic to say that the device is alive:          commands/pressure_controller_test
+INFO:       The name of topic to listen when server has born again:     homeassistant/status
+INFO:       The name of topic to report the device enabled:             enabled/pressure_controller_test
+INFO:       Pressure update difference (Atm):                           0.05
+INFO:       Pressure publish min interval (sec):                        10
+INFO:       Pump state publish min interval (sec):                      10
+INFO:    pressure:
+INFO:       minMpa: 0.20
+INFO:       maxMpa: 0.35
+INFO:       leakDetectSec: 5
+INFO:       leakDetectEnabled: true
+INFO:       pumpWeakSec: 180
+INFO:       sensorMaxMpa: 5.00
+INFO:       sensorMinVolts: 1.00
+INFO:       sensorMaxVolts: 4.85
+INFO:       samplesCount: 40
+INFO:       measureIntervalMs: 70
+INFO:       measurementsCount: 4
+INFO: Setting manager started
+INFO: Configuring WiFi...
+INFO: wifiEnabled (STA): false
+DBG0b7b1c {"hypothesisId":"H-boot","location":"WiFiController.cpp:init","message":"init enter","data":{"forceAp":0,"wifiEnabled":0,"getMode":0},"timestamp":1410}
+DBG0b7b1c {"hypothesisId":"H-A","location":"WiFiController.cpp:init","message":"before disconnect/WIFI_OFF"}
+DBG0b7b1c {"hypothesisId":"H-A","location":"WiFiController.cpp:init","message":"after disconnect, before mode OFF"}
+DBG0b7b1c {"hypothesisId":"H-A","location":"WiFiController.cpp:init","message":"after WIFI_OFF"}
+INFO: STA disabled; WiFi off
+DBG0b7b1c {"hypothesisId":"H-B","location":"WiFiController.cpp:init","message":"before IP query","data":{"apActive":0},"timestamp":1410}
+INFO: IP 0.0.0.0
+DBG0b7b1c {"hypothesisId":"H-B","location":"WiFiController.cpp:init","message":"after IP query"}
+DBG0b7b1c {"hypothesisId":"H-C","location":"WiFiController.cpp:init","message":"before macAddress"}
+INFO: MAC 88:56:A6:7C:56:48
+DBG0b7b1c {"hypothesisId":"H-C","location":"WiFiController.cpp:init","message":"after macAddress"}
+INFO: WiFi current state: 0
+DBG0b7b1c {"hypothesisId":"H-D","location":"WiFiController.cpp:init","message":"skip WebServer WIFI_OFF","data":{"runId":"post-fix"}}
+INFO: Web server skipped (WiFi STA disabled)
+DBG0b7b1c {"hypothesisId":"H-E","location":"main.cpp:setup","message":"after WiFiController ctor"}
+INFO: WiFi controller started
+DBG0b7b1c {"hypothesisId":"H-E","location":"main.cpp:setup","message":"before isConnected/OTA decision"}
+INFO: OTA skipped (WiFi not connected / not AP / STA OTA disabled)
+INFO: MQTT client skipped (WiFi STA not connected)
+Pump controller ready
